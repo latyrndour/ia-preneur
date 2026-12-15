@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3D27A"/><stop offset=".5" stop-color="#D4AF37"/><stop offset="1" stop-color="#A67C1B"/></linearGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1F4E9E"/><stop offset="1" stop-color="#0E7C4A"/></linearGradient>
+</defs>
+<rect width="600" height="600" fill="#0B0F14"/>
+<circle cx="300" cy="215" r="132" fill="#0B0F14" stroke="url(#ring)" stroke-width="12"/>
+<circle cx="300" cy="215" r="117" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+<circle cx="205" cy="175" r="2" fill="#4A8FE0" opacity=".8"/><circle cx="395" cy="190" r="2.2" fill="#4A8FE0" opacity=".8"/><circle cx="270" cy="290" r="1.6" fill="#4A8FE0" opacity=".8"/><circle cx="335" cy="295" r="1.8" fill="#4A8FE0" opacity=".8"/><circle cx="300" cy="175" r="1.5" fill="#4A8FE0" opacity=".8"/><circle cx="215" cy="225" r="1.4" fill="#4A8FE0" opacity=".8"/><circle cx="388" cy="240" r="1.5" fill="#4A8FE0" opacity=".8"/>
+<polyline points="228,268 246,160 300,226 354,160 372,268" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round" opacity=".9"/>
+<path d="M228,258 L230.8,265.2 L238,268 L230.8,270.8 L228,278 L225.2,270.8 L218,268 L225.2,265.2 Z" fill="url(#gold)"/><path d="M246,147 L249.64,156.36 L259,160 L249.64,163.64 L246,173 L242.36,163.64 L233,160 L242.36,156.36 Z" fill="url(#gold)"/><path d="M300,216 L302.8,223.2 L310,226 L302.8,228.8 L300,236 L297.2,228.8 L290,226 L297.2,223.2 Z" fill="url(#gold)"/><path d="M354,147 L357.64,156.36 L367,160 L357.64,163.64 L354,173 L350.36,163.64 L341,160 L350.36,156.36 Z" fill="url(#gold)"/><path d="M372,258 L374.8,265.2 L382,268 L374.8,270.8 L372,278 L369.2,270.8 L362,268 L369.2,265.2 Z" fill="url(#gold)"/>
+<path d="M300,100 L305.04,112.96 L318,118 L305.04,123.04 L300,136 L294.96,123.04 L282,118 L294.96,112.96 Z" fill="#1FA463"/>
+<text x="300" y="430" text-anchor="middle" font-family="Liberation Serif, FreeSerif, serif" font-weight="700" font-size="62" letter-spacing="7" fill="#F5F1E6">MAZZAROTH</text>
+<line x1="120" y1="458" x2="282" y2="458" stroke="#D4AF37" stroke-width="2"/>
+<line x1="318" y1="458" x2="480" y2="458" stroke="#D4AF37" stroke-width="2"/>
+<path d="M300,449 L309,458 L300,467 L291,458 Z" fill="#0E7C4A"/>
+<text x="300" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="24" letter-spacing="13" fill="#4A8FE0">CONSULTING</text>
+</svg>
