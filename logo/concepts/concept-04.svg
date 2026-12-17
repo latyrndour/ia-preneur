@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<defs><linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="320" y1="460" x2="700" y2="120"><stop offset="0" stop-color="#1F4E9E"/><stop offset="1" stop-color="#0E7C4A"/></linearGradient></defs>
+<rect width="1000" height="1000" fill="#fff"/>
+<polyline points="380,440 380,190 500,320 620,190 620,440" fill="none" stroke="#0B0F14" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M626.5,255.4 A130,130 0 1 0 626.5,404.6" fill="none" stroke="#D4AF37" stroke-width="6"/>
+<line x1="330" y1="475" x2="670" y2="475" stroke="#1F4E9E" stroke-width="3"/><circle cx="500" cy="475" r="7" fill="#0E7C4A"/>
+<text x="500" y="705" text-anchor="middle" font-family="Liberation Serif, FreeSerif, serif" font-weight="700" font-size="104" letter-spacing="11" fill="#0B0F14">MAZZAROTH</text>
+<line x1="205" y1="752" x2="470" y2="752" stroke="#D4AF37" stroke-width="3"/>
+<line x1="530" y1="752" x2="795" y2="752" stroke="#D4AF37" stroke-width="3"/>
+<path d="M500,737 L515,752 L500,767 L485,752 Z" fill="#0E7C4A"/>
+<text x="500" y="828" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="40" letter-spacing="22" fill="#1F4E9E">CONSULTING</text>
+</svg>
