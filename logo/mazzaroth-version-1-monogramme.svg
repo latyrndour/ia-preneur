@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+<defs></defs>
+<rect width="1000" height="1000" fill="#fff"/>
+<path d="M493.4,378.4 A92,92 0 1 0 493.4,501.6" fill="none" stroke="#1F4E9E" stroke-width="34"/>
+<path d="M653.4,378.4 A92,92 0 1 0 653.4,501.6" fill="none" stroke="#0E7C4A" stroke-width="34"/>
+<polyline points="355,445 355,190 500,305 645,190 645,445" fill="none" stroke="#0B0F14" stroke-width="44" stroke-miterlimit="10"/>
+<polyline points="425,300 500,358 575,300" fill="none" stroke="#D4AF37" stroke-width="34"/>
+<path d="M653.4,378.4 A92,92 0 0 0 553.5,353.5" fill="none" stroke="#0E7C4A" stroke-width="34"/>
+<text x="500" y="705" text-anchor="middle" font-family="Liberation Serif, FreeSerif, serif" font-weight="700" font-size="104" letter-spacing="11" fill="#0B0F14">MAZZAROTH</text>
+<line x1="205" y1="752" x2="470" y2="752" stroke="#D4AF37" stroke-width="3"/>
+<line x1="530" y1="752" x2="795" y2="752" stroke="#D4AF37" stroke-width="3"/>
+<path d="M500,737 L515,752 L500,767 L485,752 Z" fill="#0E7C4A"/>
+<text x="500" y="828" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="40" letter-spacing="22" fill="#1F4E9E">CONSULTING</text>
+</svg>
