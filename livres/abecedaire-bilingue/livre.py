@@ -2,7 +2,7 @@
 import json, pathlib
 from dessins import MOTS, svg
 ici = pathlib.Path(__file__).parent; cfg = json.loads((ici/"config.json").read_text()); out = ici/"build"; out.mkdir(exist_ok=True)
-A = cfg["auteur"]; D = {m[0]: m for m in MOTS}
+A = cfg["auteur"]; T = cfg["titre"]; D = {m[0]: m for m in MOTS}
 FONT = "".join(f"@font-face{{font-family:Fr;font-weight:{w};src:url(../fonts/Fredoka-{w}.ttf)}}" for w in (500, 700))
 BASE = FONT + "*{box-sizing:border-box;margin:0;padding:0}body{font-family:Fr;font-weight:500;color:#000}svg{display:block}"
 
@@ -11,8 +11,8 @@ def page(html="", cls=""): return f'<section class="{cls}">{html}</section>'
 def dessin(m):
     l, a1, fr, a2, en, fn = m
     return page(f'<div class="ltr">{l}{l.lower()}</div><div class="img">{svg(fn)}</div><div class="mots"><div><small>FRANÇAIS</small>{a1} <b>{fr}</b></div><div><small>ENGLISH</small>{a2} <b>{en}</b></div></div>', "d")
-p = [page(f'<h1>C comme Chat<br>C is for Cat</h1><h2>Abécédaire bilingue à colorier<br>Bilingual ABC Coloring Book</h2><div class="t">{svg(D["C"][5])}</div><h3>{A}</h3>', "c"),
-     page(f'<div class="bas">C comme Chat, C is for Cat<br>Abécédaire bilingue à colorier / Bilingual ABC Coloring Book<br><br>© {cfg["annee"]} {A}<br>Tous droits réservés. / All rights reserved.<br><br>Police / Font: Fredoka (SIL Open Font License)</div>'),
+p = [page(f'<h1>{T}</h1><h2>Abécédaire bilingue à colorier<br>Bilingual ABC Coloring Book</h2><div class="t">{svg(D["C"][5])}</div><h3>{A}</h3>', "c"),
+     page(f'<div class="bas">{T}<br>Abécédaire bilingue à colorier / Bilingual ABC Coloring Book<br><br>© {cfg["annee"]} {A}<br>Tous droits réservés. / All rights reserved.<br><br>Police / Font: Fredoka (SIL Open Font License)</div>'),
      page(f'<h2>Ce livre appartient à<br>This book belongs to</h2><div class="ligne"></div><div class="t">{svg(D["L"][5])}</div><h2>J\'ai <span class="case"></span> ans. / I am <span class="case"></span> years old.</h2>', "c"),
      page('<h2>Pour les grands</h2><p>Dans ce livre, chaque mot commence par la même lettre en français et en anglais. Une seule lettre à retenir, deux mots à découvrir !</p><ul><li>Dites la lettre, puis les deux mots à voix haute.</li><li>Repassez les grandes lettres du doigt, puis coloriez-les.</li><li>Le verso des dessins est blanc. Avec des feutres, glissez une feuille sous la page.</li></ul><h2>For grown-ups</h2><p>In this book, every word starts with the same letter in French and in English. One letter to remember, two words to discover!</p><ul><li>Say the letter, then both words out loud.</li><li>Trace the big letters with a finger, then color them in.</li><li>The back of each drawing is blank. With markers, slip a sheet of paper under the page.</li></ul>', "g")]
 for m in MOTS: p += [dessin(m), page()]
@@ -38,11 +38,11 @@ face_html = '<div class="rond"></div>' + "".join(im(*a) for a in (("G", .45, 8.0
 dos = "".join(im(l, .75+(i%3)*2.4, 4.5+(i//3)*2.35, 2.1) for i, l in enumerate("ELKTXR"))
 cov = f'''<!doctype html><meta charset=utf-8><style>{BASE}@page{{size:{larg:.4f}in 11.25in;margin:0}}html{{background:#35b8b0}}body{{width:{larg:.4f}in;height:11.249in;background:#ffd84d;position:relative;overflow:hidden}}
 .v{{position:absolute}}.face{{position:absolute;left:{face:.4f}in;top:.125in;width:8.5in;height:11in}}.dos{{position:absolute;left:.125in;top:.125in;width:8.5in;height:11in}}
-.fond{{position:absolute;left:{face:.4f}in;right:0;top:0;bottom:0;background:#35b8b0}}.titre{{position:absolute;top:.5in;width:8.5in;text-align:center;font-weight:700;font-size:67pt;line-height:1.02;color:#fff;-webkit-text-stroke:13pt #14313a;paint-order:stroke fill}}.titre em{{font-style:normal;color:#ffd84d}}
+.fond{{position:absolute;left:{face:.4f}in;right:0;top:0;bottom:0;background:#35b8b0}}.titre{{position:absolute;top:.95in;width:8.5in;text-align:center;font-weight:700;font-size:92pt;line-height:1.02;color:#ffd84d;-webkit-text-stroke:15pt #14313a;paint-order:stroke fill}}.titre em{{font-style:normal;color:#ffd84d}}
 .st{{position:absolute;top:2.85in;width:8.5in;text-align:center;font-weight:700;font-size:22pt;line-height:1.3;color:#14313a}}.bul{{position:absolute;top:3.85in;left:1.9in;width:4.7in;background:#ff6b6b;color:#fff;border-radius:.4in;text-align:center;font-weight:700;font-size:15pt;padding:.09in}}
 .rond{{position:absolute;left:1.75in;top:4.65in;width:5in;height:5in;border-radius:50%;background:#fff3c4}}.aut{{position:absolute;top:10.15in;width:8.5in;text-align:center;font-weight:700;font-size:17pt;color:#14313a}}
 .txt{{position:absolute;left:.75in;top:.7in;width:7in;color:#14313a;font-size:16pt;line-height:1.42}}.txt b{{display:block;font-size:25pt;margin-bottom:.06in}}.txt p{{margin-bottom:.22in}}.code{{position:absolute;left:6.1in;top:9.35in;width:2.1in;height:1.3in;background:#fff}}.age{{position:absolute;left:.75in;top:9.6in;font-size:18pt;font-weight:700;color:#14313a}}</style>
 <div class="fond"></div><div class="dos"><div class="txt"><b>Une lettre, deux langues !</b><p>Avion et airplane. Chat et cat. Zèbre et zebra. 26 grands dessins à colorier, et chaque mot commence par la même lettre en français et en anglais.</p><b>One letter, two languages!</b><p>26 big, simple drawings to color. Every word starts with the same letter in French and in English.</p></div>{dos}<div class="age">3-5 ans / Ages 3-5<br>Dessins au recto seulement<br>Single-sided drawings</div><div class="code"></div></div>
-<div class="face"><div class="titre">C comme <em>Chat</em><br>C is for <em>Cat</em></div><div class="st">Abécédaire bilingue à colorier<br>Bilingual ABC Coloring Book</div><div class="bul">Français + English · 3-5 ans / ages 3-5</div>{face_html}<div class="aut">{A}</div></div>'''
+<div class="face"><div class="titre">{T}</div><div class="st">Abécédaire bilingue à colorier<br>Bilingual ABC Coloring Book</div><div class="bul">Français + English · 3-5 ans / ages 3-5</div>{face_html}<div class="aut">{A}</div></div>'''
 (out/"couverture.html").write_text(cov)
 (out/"dims.json").write_text(json.dumps({"larg": round(larg, 4)}))
