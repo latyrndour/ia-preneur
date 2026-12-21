@@ -7,7 +7,7 @@
 
 ## Détails du livre
 - **Langue :** français
-- **Titre :** Mazzaroth
+- **Titre :** C comme Chat, C is for Cat
 - **Sous-titre :** Abécédaire bilingue à colorier / Bilingual ABC Coloring Book
 - **Auteur :** Latyr N
 - **Âge :** 3 à 5 ans
