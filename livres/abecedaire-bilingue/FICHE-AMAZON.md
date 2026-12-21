@@ -1,7 +1,7 @@
 # Fiche Amazon KDP
 
 ## Avant de publier
-1. Mettre ton nom d'auteur dans `config.json` et régénérer les PDF. Le nom doit être identique dans KDP.
+1. Saisir l'auteur **Latyr N** dans KDP, écrit exactement comme sur la couverture.
 2. Créer le compte sur kdp.amazon.com : identité, compte bancaire, questionnaire fiscal.
 3. Vérifier sur Amazon qu'aucun livre ne porte déjà ce titre.
 
@@ -9,6 +9,7 @@
 - **Langue :** français
 - **Titre :** C comme Chat, C is for Cat
 - **Sous-titre :** Abécédaire bilingue à colorier / Bilingual ABC Coloring Book
+- **Auteur :** Latyr N
 - **Âge :** 3 à 5 ans
 - **Catégories à chercher :** livres pour enfants > coloriage ; alphabet ; apprentissage des langues
 - **Contenu créé par IA :** répondre **oui**. Textes et images ont été générés par une IA ; Amazon exige cette déclaration.
