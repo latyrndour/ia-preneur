@@ -6,6 +6,7 @@ Abécédaire bilingue à colorier, 3-5 ans. Chaque mot commence par la même let
 - `couverture.pdf` : dos + tranche + face, fond perdu de 0,125 po compris
 - `FICHE-AMAZON.md` : textes à copier dans KDP, prix, étapes de lancement
 - `ebook.epub`, `couverture-ebook.jpg`, `FICHE-EBOOK.md` : version ebook en couleur pour tablettes (`python3 ebook.py pages && node ebook.js && python3 ebook.py epub`)
+- `ebook-pour-kindle-create.pdf` : pages de l'ebook à importer dans Kindle Create pour exporter un KPF
 - `config.json` : nom d'auteur et année
 
 Régénérer les PDF après une modification : `python3 livre.py && node rendu.js` (Playwright requis).

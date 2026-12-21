@@ -39,3 +39,6 @@ else:
         z.writestr("OEBPS/content.opf", opf); z.writestr("OEBPS/nav.xhtml", nav)
         for n, alt, *_ in P: z.write(out/"ebook"/f"{n}.jpg", f"OEBPS/{n}.jpg")
         for n, alt, *_ in int_: z.writestr(f"OEBPS/{n}.xhtml", X(alt[:60], f'<div><img src="{n}.jpg" alt="{escape(alt)}"/></div>', vp))
+    from PIL import Image  # PDF à importer dans Kindle Create pour produire un KPF
+    ims = [Image.open(out/"ebook"/f"{n}.jpg").convert("RGB") for n, *_ in int_]
+    ims[0].save(ici/"ebook-pour-kindle-create.pdf", save_all=True, append_images=ims[1:], resolution=200, quality=92)
