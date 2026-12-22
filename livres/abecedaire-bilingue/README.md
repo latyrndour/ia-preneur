@@ -1,4 +1,4 @@
-# C comme Chat, C is for Cat
+# L'ABC des mots jumeaux / Twin Words ABC
 
 Abécédaire bilingue à colorier, 3-5 ans. Chaque mot commence par la même lettre en français et en anglais.
 

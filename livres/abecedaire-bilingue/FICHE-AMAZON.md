@@ -7,7 +7,7 @@
 
 ## Détails du livre
 - **Langue :** français
-- **Titre :** C comme Chat, C is for Cat
+- **Titre :** L'ABC des mots jumeaux / Twin Words ABC
 - **Sous-titre :** Abécédaire bilingue à colorier / Bilingual ABC Coloring Book
 - **Auteur :** Mazzaroth
 - **Âge :** 3 à 5 ans

@@ -37,11 +37,11 @@ def texte(d, t, taille=None, gras=False, centre=True, lang=None):
     if centre: p.alignment = AL.CENTER
     if lang: langue(r._r.get_or_add_rPr(), lang)
     return p
-T = "C comme Chat, C is for Cat"
+T = f'{A["titre_fr"]} / {A["titre_en"]}'
 
 # Ebook : vrai texte, un chapitre par lettre
 d = doc(6, 9, .6, T)
-d.add_paragraph(T, style="Title"); texte(d, "Imagier bilingue"); texte(d, "Bilingual ABC Picture Book", lang="en-US")
+d.add_paragraph(A["titre_fr"], style="Title"); texte(d, A["titre_en"], 22, True, lang="en-US"); texte(d, "Imagier bilingue"); texte(d, "Bilingual ABC Picture Book", lang="en-US")
 image(d.add_paragraph(), out/"mots"/"C.jpg", 3.6, "Un chat / a cat"); texte(d, A["auteur"], 16, True)
 texte(d, f'© {A["annee"]} {A["auteur"]}. Tous droits réservés. / All rights reserved.', 10)
 def chap(t):

@@ -4,7 +4,7 @@ Imagier en couleur tiré du livre de coloriage. On le lit, on ne le colorie pas 
 
 ## 1. Détails (Créer > Ebook Kindle)
 - **Langue :** français
-- **Titre :** C comme Chat, C is for Cat
+- **Titre :** L'ABC des mots jumeaux / Twin Words ABC
 - **Sous-titre :** Imagier bilingue / Bilingual ABC Picture Book
 - **Auteur :** Mazzaroth (prénom vide)
 - **Droits :** je détiens les droits d'auteur
