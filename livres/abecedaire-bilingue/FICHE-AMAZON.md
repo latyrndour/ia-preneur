@@ -7,8 +7,8 @@
 
 ## Détails du livre
 - **Langue :** français
-- **Titre :** L'ABC des mots jumeaux
-- **Sous-titre :** Twin Words ABC : abécédaire bilingue à colorier / Bilingual ABC Coloring Book
+- **Titre :** L'ABC des mots jumeaux / Twin Words ABC
+- **Sous-titre :** Abécédaire bilingue à colorier / Bilingual ABC Coloring Book
 - **Auteur :** Mazzaroth
 - **Âge :** 3 à 5 ans
 - **Catégories à chercher :** livres pour enfants > coloriage ; alphabet ; apprentissage des langues
